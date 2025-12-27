@@ -1,0 +1,212 @@
+/* ==============================
+   MEDIA QUERIES (Responsive Design)
+================================*/
+
+/* ---- Large Tablets / Small Laptops (Max-Width: 1200px) ---- */
+@media screen and (max-width: 1200px) {
+
+  /* Desktop nav hide, hamburger show */
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+  }
+
+  /* Profile section more compact */
+  #profile {
+    height: auto;
+    min-height: 80vh;
+    padding-top: 2.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .section__pic-container {
+    width: 280px;
+    height: 280px;
+    margin: 0 auto 2rem;
+  }
+
+  /* Generic section layout tightening */
+  .section-container {
+    gap: 2rem;
+    height: auto;
+  }
+
+  /* Projects grid: 2 columns where possible */
+  .projects-container {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+/* ---- Tablets (Max-Width: 991px) ---- */
+@media screen and (max-width: 991px) {
+
+  /* Give sections breathing room */
+  section {
+    margin: 0 5%;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  /* Stack profile + about vertically with center text */
+  #profile,
+  .section-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+  }
+
+  .section__pic-container {
+    width: 250px;
+    height: 250px;
+  }
+
+  .section__text {
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  /* About cards stacked */
+  .about-containers {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .details-container {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  /* Experience cards centered */
+  .experience-details-container {
+    align-items: center;
+  }
+
+  /* Hide scroll arrows on tablet/mobile */
+  .arrow {
+    display: none;
+  }
+
+  /* Contact card width */
+  .contact-info-upper-container {
+    width: 100%;
+  }
+}
+
+/* ---- Mobile Phones (Max-Width: 600px) ---- */
+@media screen and (max-width: 600px) {
+
+  /* Navigation */
+  nav {
+    height: 65px;
+    padding: 0 1rem;
+    border-radius: 0;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  /* Hamburger menu panel */
+  .menu-links {
+    width: 65%;
+    right: 0;
+    top: 65px;
+    border-radius: 0 0 0 1rem;
+  }
+
+  /* Sections */
+  section {
+    margin: 0 1rem;
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  /* Profile section */
+  #profile {
+    gap: 1.2rem;
+  }
+
+  .section__pic-container {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 1.5rem;
+    animation: floatImage 4s ease-in-out infinite;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1.3rem;
+  }
+
+  .btn-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  /* Projects: single column */
+  .projects-container {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .project-img {
+    height: auto;
+  }
+
+  /* Contact section */
+  #contact {
+    height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .contact-info-upper-container {
+    flex-direction: column;
+    padding: 1.5rem;
+    width: 100%;
+  }
+
+  .contact-info-container p {
+    font-size: 1rem;
+    word-break: break-all;
+  }
+
+  /* Footer */
+  footer {
+    height: auto;
+    padding: 2rem 0;
+  }
+
+  footer .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* ---- Smooth, subtle float animation for profile image ---- */
+@keyframes floatImage {
+  0% {
+    transform: translateY(0) rotate3d(0, 1, 0, 0deg);
+  }
+
+  50% {
+    transform: translateY(-15px) rotate3d(0, 1, 0, 4deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate3d(0, 1, 0, 0deg);
+  }
+}
